@@ -1,0 +1,1142 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+input,
+select,
+p,
+ul,
+.form-group,
+ol {
+    margin: 0px;
+    padding: 0px;
+}
+
+@font-face {
+    font-family: 'Font Awesome';
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url("../webfonts/fa-brands-400.eot");
+    src: url("../webfonts/fa-brands-400.eot?#iefix") format("embedded-opentype"), url("../webfonts/fa-brands-400.woff2") format("woff2"), url("../webfonts/fa-brands-400.woff") format("woff"), url("../webfonts/fa-brands-400.ttf") format("truetype"), url("../webfonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+    font-family: 'Font Awesome';
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url("../webfonts/fa-regular-400.eot");
+    src: url("../webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"), url("../webfonts/fa-regular-400.woff2") format("woff2"), url("../webfonts/fa-regular-400.woff") format("woff"), url("../webfonts/fa-regular-400.ttf") format("truetype"), url("../webfonts/fa-regular-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+    font-family: 'Font Awesome';
+    font-style: normal;
+    font-weight: 900;
+    font-display: block;
+    src: url("../webfonts/fa-solid-900.eot");
+    src: url("../webfonts/fa-solid-900.eot?#iefix") format("embedded-opentype"), url("../webfonts/fa-solid-900.woff2") format("woff2"), url("../webfonts/fa-solid-900.woff") format("woff"), url("../webfonts/fa-solid-900.ttf") format("truetype"), url("../webfonts/fa-solid-900.svg#fontawesome") format("svg");
+}
+
+html,
+body {
+    font-family: 'Open Sans', sans-serif;
+    height: 100%;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+a:hover {
+    color: #352d15;
+    text-decoration: none;
+}
+
+.bodyCont {
+    min-height: 100%;
+    position: relative;
+}
+
+.mainCont {
+    padding-top: 80px;
+    padding-bottom: 191px;
+}
+
+
+/************************************************************
+style for signup
+*************************************************************/
+
+.signupHead {
+    margin: 80px 0px;
+}
+
+.signupHead img {
+    display: table;
+    margin: 0 auto;
+}
+
+.signUp label {
+    font-size: 24px;
+    color: #3a3a3a;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.signUp input {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.signUp input:focus {
+    box-shadow: none;
+    border-color: #fec10f;
+}
+
+.signUp select {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    position: relative;
+    z-index: 10;
+}
+
+.downArrow {
+    position: relative;
+}
+
+
+/*.downArrow::after {
+    position: absolute;
+    font-family: 'Font Awesome';
+    font-size: 30px;
+    color: #6a6a6a;
+    content: '\f107';
+    right: 20px;
+    top: 38%;
+    line-height: 21px;
+    font-weight: bold;
+    z-index: 11;
+
+}*/
+
+.downArrow select {
+    background-image: url(../images/d-arrow-b.png);
+    background-size: 24px 16px;
+    background-position: right 28px;
+    background-repeat: no-repeat;
+}
+
+.signUp select:focus {
+    box-shadow: none;
+    border-color: #fec10f;
+}
+
+.btn-default {
+    width: 100% !important;
+    height: 77px !important;
+    padding: 0px !important;
+    font-size: 28px !important;
+    color: #ffffff !important;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: #50be8f;
+    border: 1px solid #50be8f;
+}
+
+.btn-default:hover {
+    background-color: #41a47a;
+    border: 1px solid #41a47a;
+}
+
+
+/*******************************************************************
+style for login
+********************************************************************/
+
+.loginHead {
+    margin: 80px 0px 0px 0px;
+}
+
+.loginHead img {
+    display: table;
+    margin: 0 auto;
+}
+
+.loginCont label {
+    font-size: 24px;
+    color: #3a3a3a;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.loginCont input {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.loginCont input:focus {
+    box-shadow: none;
+    border-color: #41a47a;
+}
+
+.loginCont select {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+    z-index: 10;
+}
+
+.loginCont select:focus {
+    box-shadow: none;
+    border-color: #fec10f;
+}
+
+.loginCont input[type='checkbox'] {
+    width: 35px;
+    height: 35px;
+}
+
+label.remember {
+    position: absolute;
+    top: 0;
+    left: 62px;
+}
+
+
+/*********************************************
+style for home page
+**********************************************/
+
+.siteHeader {
+    position: fixed;
+    width: 100%;
+    padding: 0px;
+    background-color: #f9f9f9;
+    z-index: 20;
+    border-top: 5px solid #50be8f;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.rightMenu ul {
+    float: right;
+}
+
+.rightMenu ul li {
+    display: inline-block;
+    margin: 0px 20px;
+    position: relative;
+}
+
+.rightMenu ul li span.notifyNum {
+    width: 30px;
+    height: 30px;
+    background-color: #ed1574;
+    color: #fff;
+    line-height: 21px;
+    border-radius: 50%;
+    position: absolute;
+    left: 70%;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+}
+
+.rightMenu ul li:last-child {
+    margin-right: 0px;
+}
+
+.slideMenu {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    top: 0;
+    left: auto;
+    right: -100%;
+    z-index: 50;
+    -webkit-transition: all 0.5s ease-in-out;
+    -moz-transition: all 0.5s ease-in-out;
+    transition: all 0.5s ease-in-out;
+}
+
+.slideMenu.active {
+    right: 0;
+}
+
+.slideMenu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slideMenu ul {
+    text-align: center;
+}
+
+.slideMenu ul li {
+    display: block;
+    font-size: 24px;
+    margin: 15px 0px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 30px;
+    right: 110px;
+    cursor: pointer;
+}
+
+.slideMenu ul li a {
+    color: #ffffff;
+}
+
+.meetingHead h1 {
+    font-size: 42px;
+    color: #303030;
+    font-weight: 600;
+    margin-top: 70px;
+    text-align: center;
+}
+
+.homeCont ul {
+    width: 100%;
+    column-count: 2;
+    text-align: center;
+    column-gap: 50px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.homeCont ul li {
+    display: inline-block;
+    text-align: center;
+    margin: 40px 20px;
+}
+
+.homeCont ul li h4 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.homeCont ul li img {
+    background-color: #fec10f;
+    padding: 50px;
+    border-radius: 50px;
+}
+
+.homeCont ul li a {
+    display: block;
+    color: #414141;
+}
+
+.homeCont ul li a:hover {
+    text-decoration: none;
+}
+
+.homeCont ul li a:hover img {
+    background-color: #fec10f;
+}
+
+
+/*********************************************
+style for Meeting page
+**********************************************/
+
+.filterBar {
+    width: 100%;
+    height: auto;
+    padding: 25px 0px 15px;
+    background-color: #fec10f;
+    border-top: 1px solid #ffffff;
+}
+
+.filterBar h1.main-title,
+.favoriteHead h1.main-title {
+    /*font-weight:bold;*/
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.filterBar input {
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 10px 15px;
+    color: #ffffff;
+}
+
+.filterBar input:focus {
+    box-shadow: none;
+    border-color: #ffffff;
+    background: transparent;
+    color: #ffffff;
+}
+
+
+/*.filterBar select {
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 10px 15px;
+    color: #ffffff;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}*/
+
+.filterBar select {
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 10px 15px;
+    color: #ffffff;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url(../images/d-arrow-w.png);
+    background-size: 24px 16px;
+    background-position: right 14px;
+    background-repeat: no-repeat;
+}
+
+.filterBar select:focus {
+    box-shadow: none;
+    border-color: #ffffff;
+    background: transparent;
+}
+
+.filterBar select,
+.filterBar input {
+    margin: 5px 0;
+}
+
+
+/*.meetingArrow::after {
+    position: absolute;
+    font-family: 'Font Awesome';
+    font-size: 20px;
+    color: #ffffff;
+    content: '\f107';
+    right: 36px;
+    top: 31%;
+    line-height: 21px;
+    font-weight: bold;
+    z-index: 11;
+}*/
+
+.calenderIcon {
+    position: relative;
+}
+
+.calenderIcon::after {
+    position: absolute;
+    font-family: 'Font Awesome';
+    font-size: 20px;
+    color: #ffffff;
+    content: '\f073';
+    right: 20px;
+    top: 29%;
+    line-height: 21px;
+    font-weight: bold;
+    z-index: 11;
+}
+
+.meetingBody {
+    width: 100%;
+    height: auto;
+    padding: 20px 0px;
+}
+
+.meetingCont {
+    width: 100%;
+    height: auto;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    border-left: 5px solid #50be8f;
+    margin-top: 20px;
+    box-shadow: 2px 1px 10px 1px rgba(0, 0, 0, 0.2);
+    display: flex;
+}
+
+.time {
+    width: 80px;
+}
+
+.time h5 {
+    font-size: 24px;
+    color: #4f4f4f;
+    font-weight: 600;
+}
+
+.time h5 span {
+    display: block;
+}
+
+.callTo {
+    width: 150px;
+}
+
+
+/*.callTo a {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: #50be8f;
+    border: 2px solid #fec10f;
+    padding: 12px 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}*/
+
+.callTo a {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ed1574;
+    border: 2px solid #ed1574;
+    padding: 12px 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.callTo a:hover {
+    text-decoration: none;
+    background-color: #ed1574;
+    color: #ffffff;
+}
+
+
+/*.groupCheck {
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}*/
+
+.groupCheck {
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    margin-top: 10px;
+}
+
+.groupCheck input[type=checkbox] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background: transparent;
+    position: relative;
+    visibility: hidden;
+    width: auto;
+    height: auto;
+    display: none;
+}
+
+.groupCheck label {
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.groupCheck input[type=checkbox],
+.groupCheck input[type=checkbox]+label::before {
+    font-size: 18px;
+    line-height: 20px;
+    cursor: pointer;
+    vertical-align: middle;
+    /*    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%;*/
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+}
+
+.groupCheck input[type=checkbox]+label::before {
+    content: '';
+    text-align: center;
+    background: #fff;
+    box-shadow: inset 0 0 10px #50be8f;
+    display: inline-block;
+    pointer-events: none;
+    opacity: 1;
+    color: black;
+    border: 3px solid #50be8f;
+    width: 35px;
+    height: 35px;
+    border-radius: 4px;
+}
+
+.groupCheck input[type=checkbox]+label {
+    line-height: 20px;
+}
+
+.groupCheck input[type=checkbox]:hover {
+    cursor: pointer;
+}
+
+.groupCheck input[type=checkbox]:hover+label::before {
+    content: '';
+    background: #c4efdc;
+    box-shadow: inset 0 0 13px #228c5f;
+}
+
+.groupCheck input[type=checkbox]:checked+label::before {
+    font-family: 'Font Awesome';
+    content: url('../images/arrow.png');
+    box-shadow: inset 0px 0px 100px #50be8f, 0px 0px 10px #ffffff;
+    padding-top: 5px;
+    padding-left: 2px;
+}
+
+.groupCheck input[type=checkbox]:checked:hover+label::before {
+    opacity: 1;
+}
+
+.meetingTopics {
+    /*width: calc(100% - 230px);*/
+    width: calc(100% - 150px);
+    padding: 0px 15px;
+}
+
+.meetingTopics h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #323232;
+    padding-bottom: 10px
+}
+
+.meetingTopics p {
+    font-size: 22px;
+    font-weight: 400;
+    color: #484848;
+    margin: 10px 0 10px 0px;
+}
+
+.filterBar input::-webkit-input-placeholder {
+    color: #ffffff;
+}
+
+.filterBar input:-ms-input-placeholder {
+    color: #ffffff;
+}
+
+.filterBar input::placeholder {
+    color: #ffffff;
+}
+
+.imput_radio {
+    margin: 0;
+}
+
+.imput_radio input[type=checkbox] {
+    display: none;
+    margin: 0px;
+}
+
+.imput_radio input[type="checkbox"]+label {
+    display: inline-block;
+    padding: 15px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background: #50be8f;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.imput_radio input[type="checkbox"]:checked+label {
+    background-color: #ed1574;
+    color: #fff;
+}
+
+.tagLink {
+    margin-top: 0px !important;
+    margin-bottom: 20px;
+}
+
+.tagLink li {
+    display: inline-block !important;
+    margin: 0px 0px !important;
+}
+
+.tagLink li a {
+    display: inline-block;
+    padding: 5px 15px !important;
+    background-color: transparent;
+    border: 1px solid #fec10f;
+    color: #000;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 4px 10px;
+    border-radius: 5px;
+}
+
+.tagLink li a:hover {
+    background-color: #fec10f;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+/*********************************************
+style for details page
+**********************************************/
+
+.detailsCont {
+    width: 100%;
+    height: auto;
+    padding-top: 94px;
+    padding-bottom: 50px;
+}
+
+.detailsCont h1 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.detailsCont ul {
+    margin-top: 20px;
+}
+
+.detailsCont ul li {
+    display: block;
+    font-size: 20px;
+    margin: 15px 0px;
+    font-weight: 700;
+    color: #636363;
+}
+
+.detailsCont ul li h6 {
+    display: inline-block;
+    font-weight: 400;
+    width: 195px;
+    font-size: 20px;
+    color: #424242;
+}
+
+.detailsCont ul li span {
+    display: inline-block;
+    width: 30px;
+    color: #424242;
+    font-weight: 400;
+    text-align: center;
+}
+
+.detailsCont ul li h6 i.far {
+    color: #fec10f;
+    margin-right: 5px;
+}
+
+.detailsCont p {
+    font-size: 22px;
+    margin: 20px 0px;
+    font-weight: 600;
+    color: #4c4c4c;
+}
+
+.joinNow {
+    display: inline-block;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background: #50be8f;
+    color: #ffffff;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.joinNow:hover {
+    text-decoration: none;
+    background-color: #fec10f;
+    color: #ffffff;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background: #fec10f;
+    color: #ffffff;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.btn-back:hover {
+    text-decoration: none;
+    background-color: #e3aa05;
+    color: #ffffff;
+}
+
+#coachModal .modal-header {
+    background-color: #fec10f;
+}
+
+.insHead {
+    width: 100%;
+    display: inline-flex;
+}
+
+.insImg {
+    width: 30%;
+}
+
+.insInfo {
+    width: 70%;
+    padding: 0px 15px;
+}
+
+.insInfo ul li {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.insDetails {
+    width: 100%;
+    display: block;
+    padding: 15px 0px;
+}
+
+.insDetails p {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+
+/*********************************************
+style for profile page
+**********************************************/
+
+.profileCont {
+    padding-top: 94px;
+}
+
+.profileCont label {
+    font-size: 24px;
+    color: #3a3a3a;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.profileCont input {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.profileCont input:focus {
+    box-shadow: none;
+    border-color: #fec10f;
+}
+
+.profileCont select {
+    width: 100%;
+    height: 74px;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+    margin-bottom: 45px;
+    font-size: 20px;
+    color: #6a6a6a;
+    opacity: 1;
+    padding: 10px 20px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+    z-index: 10;
+}
+
+.profileCont select:focus {
+    box-shadow: none;
+    border-color: #fec10f;
+}
+
+.checkboxGroup ul {
+    column-count: 3;
+}
+
+.checkboxGroup ul li {
+    display: block;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.checkboxGroup ul li label {
+    display: inline-block;
+    font-size: 16px;
+    margin-bottom: 0px;
+    position: relative;
+}
+
+.defaultCheckbox {
+    width: 20px !important;
+    height: 20px !important;
+    margin-bottom: 0px !important;
+}
+
+.checkboxGroup {
+    margin-bottom: 40px;
+}
+
+
+/*********************************************
+style for help page
+**********************************************/
+
+.helpCont {
+    padding-top: 94px;
+}
+
+.helpCont h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.helpTopic {
+    width: 100%;
+}
+
+.helpTopic h2 {
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 10px;
+}
+
+.helpTopic p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 20px 0px;
+}
+
+
+/**********************************************
+style for favorites page
+***********************************************/
+
+.favoriteHead {
+    width: 100%;
+    padding: 30px 0px 0;
+    background-color: #fec10f;
+}
+
+.favoriteHead .nav-tabs {
+    border-bottom: none;
+    display: flex;
+    justify-content: center;
+}
+
+.favoriteHead .nav-tabs .nav-link {
+    font-size: 20px;
+    margin: 0px 3px;
+    padding: 10px 30px;
+    /* border-radius: 30px; */
+    letter-spacing: 1px;
+    background-color: #50be8f;
+    color: #fff;
+}
+
+.favoriteHead .nav-tabs .nav-link:hover {
+    border-color: #50be8f;
+}
+
+
+/*.favoriteHead .nav-tabs .nav-link.active {
+    background-color: #ed1574;
+    border-color: #ed1574;
+}*/
+
+.favoriteHead .nav-tabs .nav-link.active {
+    background-color: #fff;
+    border-color: #fff;
+    color: #000;
+}
+
+.favoriteBody {
+    width: 100%;
+    padding: 50px 0px;
+}
+
+
+/*********************************************
+style for footer
+**********************************************/
+
+.siteFooter {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 191px;
+}
+
+.footerLink {
+    width: 100%;
+    padding: 60px 0px;
+}
+
+.footerLink ul {
+    text-align: center;
+}
+
+.footerLink ul li {
+    display: inline-block;
+    font-size: 22px;
+    margin: 0px 10px;
+    position: relative;
+}
+
+.footerLink ul li:first-child:after {
+    position: absolute;
+    content: '|';
+    right: -20px;
+    top: 0;
+}
+
+.footerLink ul li a {
+    color: #3d3d3d;
+}
+
+.footerLink ul li a:hover {
+    color: #000000;
+}
+
+.footerLink p {
+    font-size: 19px;
+    color: #3d3d3d;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #50be8f;
+    border-color: #50be8f;
+}
+
+.btn-info.focus,
+.btn-info:focus,
+.btn-info:hover {
+    color: #fff;
+    background-color: #3caa7b;
+    border-color: #3caa7b;
+}
+
+.breadcrumb {
+    justify-content: right;
+    background-color: transparent;
+    margin-bottom: 0;
+    display: block;
+    text-align: right;
+    padding: 10px 0px;
+}
+
+li.breadcrumb-item {
+    display: inline-block;
+}
+
+.breadcrumb-item.active {
+    color: #fff;
+}
+
+.alert-danger {
+    color: #ed1574;
+    background-color: #fff;
+    border-color: #f5c6cb;
+}
+
+.alert-success {
+    color: #50be8f;
+    background-color: #fff;
+    border-color: #c3e6cb;
+}
+.small, small {
+    font-size: 100%;
+    font-weight: 400;
+}
+.signUp .f-s-12 {
+    position: relative;
+    bottom: 21px;
+}

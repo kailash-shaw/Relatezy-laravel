@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+
+.bg-primary {
+    background-color: #50be8f !important;
+}
+
+.login-bg {
+    background-color: transparent !important;
+}
+
+.bg-success {
+    background-color: #65bb79 !important;
+}
+
+.bg-warning {
+    background-color: #fec10f !important;
+}
+
+.bg-red {
+    background-color: #d55662 !important;
+}
+
+.bg-blue {
+    /*background-color: #1c9d8b !important;*/
+    background-color: #ed1574 !important;
+}
+
+.dt-action {
+    width: 80px !important
+}
+
+.dt-status {
+    width: 70px !important
+}
+
+.btn-action .btn {
+    padding: 0.375rem 0.5rem;
+}
+
+.list-inline-item .form-control {
+    display: inline;
+}
+
+table.dataTable td.dataTables_empty,
+table.dataTable th.dataTables_empty {
+    text-align: center;
+    color: #ed1574;
+}
+
+table.dataTable thead .sorting:before,
+table.dataTable thead .sorting_asc:before,
+table.dataTable thead .sorting_desc:before,
+table.dataTable thead .sorting_asc_disabled:before,
+table.dataTable thead .sorting_desc_disabled:before {
+    /*content: "\f062"!important;*/
+    font-weight: 900
+}
+
+table.dataTable thead .sorting:after,
+table.dataTable thead .sorting_asc:after,
+table.dataTable thead .sorting_desc:after,
+table.dataTable thead .sorting_asc_disabled:after,
+table.dataTable thead .sorting_desc_disabled:after {
+    /*content: "\f30c"!important;*/
+    font-weight: 900
+}
+
+.dataTables_filter input[type="search"],
+div.dataTables_wrapper div.dataTables_filter input {
+    max-width: 100% !important;
+    width: 350px !important;
+}
+
+.select2-container {
+    max-width: 100%;
+    width: 100% !important;
+}
+
+.select2-container .select2-selection--single {
+    height: 38px !important;
+    padding: 4px 5px;
+}
+
+.select2-container--default .select2-selection--single {
+    border: 1px solid #ced4da !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    top: 6px !important;
+}
+
+.sb-sidenav-light .sb-sidenav-menu .nav-link:hover .sb-nav-link-icon {
+    color: #fff;
+}
+
+.input-order {
+    width: 70px;
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: #ffffff;
+    opacity: 1;
+    border: none;
+}
+
+.badge-font-size {
+    font-size: 14px;
+
+}
+
+.patient_list_moderator {
+    -webkit-column-count: 4;
+    -moz-column-count: 4;
+    column-count: 4;
+    text-transform: capitalize;
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.patient_list_moderator li {
+    position: relative;
+    padding-left: 20px
+}
+
+.patient_list_moderator li::after {
+    width: 6px;
+    height: 6px;
+    position: absolute;
+    left: 0;
+    content: " ";
+    background: #28a745;
+    top: 8px;
+}
+
+@media (max-width:576px) {
+    div.dataTables_wrapper div.dataTables_paginate ul.pagination {
+        justify-content: center !important;
+    }
+
+    div.table-responsive>div.dataTables_wrapper>div.row>div[class^="col-"]:last-child {
+        padding-right: 0.75rem !important;
+    }
+
+    div.table-responsive>div.dataTables_wrapper>div.row>div[class^="col-"]:first-child {
+        padding-left: 0.75rem !important;
+    }
+
+
+    .dataTables_filter input[type="search"],
+    div.dataTables_wrapper div.dataTables_filter input {
+        max-width: 100% !important;
+        width: 250px !important;
+    }
+
+
+    .list-heading h1 {
+        font-size: 28px;
+
+    }
+
+    .patient_list_moderator {
+        -webkit-column-count: 1;
+        -moz-column-count: 1;
+        column-count: 1;
+    }
+}

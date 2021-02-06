@@ -1,0 +1,159 @@
+@media (min-width: 992px) and (orientation: landscape) {
+    .homeCont ul li img {
+        padding: 30px;
+        border-radius: 50px;
+    }
+    .homeCont ul {
+        column-count: inherit;
+        column-gap: 15px;
+        max-width: inherit;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 640px) {
+    .homeCont ul {
+        column-gap: 0px;
+    }
+    .homeCont ul li img {
+        padding: 22px;
+        border-radius: 28px;
+    }
+}
+
+@media only screen and (max-width: 767px) and (min-width: 640px) {
+    .homeCont ul li img {
+        padding: 30px;
+    }
+}
+
+@media only screen and (max-width: 767px) and (min-width: 576px) {
+    .rightMenu ul li {
+        margin: 0px 15px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .emptyLabel {
+        display: none;
+    }
+    .closeBtn {
+        right: 30px;
+    }
+    .meetingCont {
+        display: block;
+        border-top: 5px solid #50be8f;
+        margin-top: 50px;
+        border-left: none;
+    }
+    .time {
+        width: 100%;
+    }
+    .meetingTopics {
+        width: 100%;
+        padding: 0px;
+        margin: 30px 0px;
+    }
+    .time {
+        padding-bottom: 10px;
+        border-bottom: 1px solid #cccccc;
+    }
+    .time h5 span {
+        display: inline-block;
+    }
+    .loginHead {
+        margin: 60px 0px 0px 0px;
+    }
+    .select2-container {
+    margin: 0 0 44px!important;
+}
+}
+
+@media only screen and (max-width: 575px) {
+    .breadcrumb {
+        padding: 10px 0px;
+        text-align: left;
+    }
+    .filterBar {
+        padding: 20px 15px;
+    }
+    .filterBar h1.main-title,
+    .favoriteHead h1.main-title {
+        margin-bottom: 0px;
+    }
+    .btn-right-abs {
+    top: 37px;
+}
+}
+
+@media only screen and (max-width: 480px) {
+    .footerLink ul li:first-child:after {
+        display: none;
+    }
+    .footerLink ul li {
+        margin: 10px 0px;
+        display: block;
+    }
+    .footerLink p {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+    .rightMenu ul li img {
+        width: 30px;
+    }
+    .meetingHead h1 {
+        font-size: 28px;
+    }
+    .homeCont ul {
+        column-count: 1;
+    }
+    .homeCont ul li {
+        margin: 30px 0px 0px 0px;
+    }
+    .closeBtn img {
+        width: 35px;
+    }
+    .detailsCont ul li h6 {
+        width: 100%;
+    }
+    .detailsCont ul li span {
+        color: #ffffff;
+    }
+    .logo img {
+        width: 150px;
+    }
+    .mainCont {
+        padding-top: 77px;
+    }
+    .rightMenu ul li {
+        margin: 0px 15px;
+    }
+    .checkboxGroup ul {
+        column-count: 2;
+    }
+    .favoriteHead .nav-tabs {
+        display: block;
+    }
+}
+
+@media (min-width: 480px) {
+    .container,
+    .container-sm {
+        width: 90%;
+        max-width: 1140px;
+    }
+}
+
+@media (max-width: 660px) {
+    .mainCont {
+        padding-top: 60px;
+    }
+    .siteHeader {
+        padding: 10px 0;
+    }
+    .favoriteHead .nav-tabs .nav-link {
+        padding: 10px 17px;
+        letter-spacing: 0px;
+    }
+}
